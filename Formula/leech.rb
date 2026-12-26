@@ -1,7 +1,6 @@
 class Leech < Formula
   desc "Find rebuildable build folders and print the commands to delete them"
   homepage "https://github.com/mineiro/leech"
-  version "0.1.3"
   license "MIT"
 
   depends_on macos: :sequoia
