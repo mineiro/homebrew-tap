@@ -7,23 +7,23 @@ class Gaffer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mineiro/gaffer/releases/download/v0.1.0/gaffer-macos-arm64.tar.gz"
-      sha256 "d6916587c160126aec8db365e3c3cb42c892d83bc481d12158141963b99c84f5"
+      url "https://github.com/mineiro/gaffer/releases/download/v0.1.1/gaffer-macos-arm64.tar.gz"
+      sha256 "aa4eeee0a49b4b3a668d7f84ed0ae820878ddf4eb08e6eb887be9368288aaa65"
     end
     on_intel do
-      url "https://github.com/mineiro/gaffer/releases/download/v0.1.0/gaffer-macos-x86_64.tar.gz"
-      sha256 "a0cddef5d767a1a6113bd5bb0e86e7fe5661a1193acca022c089a2e4ec14e8e6"
+      url "https://github.com/mineiro/gaffer/releases/download/v0.1.1/gaffer-macos-x86_64.tar.gz"
+      sha256 "1e6ef0d3914b8bd5f5a0c923d6c5f848521f0127b9b0bcc73e3023de9bf46576"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mineiro/gaffer/releases/download/v0.1.0/gaffer-linux-arm64.tar.gz"
-      sha256 "ba2aa15df0443b8e29727cff1af39706979e054a637d38203bdcca7efcd15491"
+      url "https://github.com/mineiro/gaffer/releases/download/v0.1.1/gaffer-linux-arm64.tar.gz"
+      sha256 "4602dc0f193c3983ceef335a1a823e13ae81122eef2b437b5af2e99a47b26743"
     end
     on_intel do
-      url "https://github.com/mineiro/gaffer/releases/download/v0.1.0/gaffer-linux-x86_64.tar.gz"
-      sha256 "b04f2075eff554849cf0746877a621101700b5521d6e34b440b9743294c2006d"
+      url "https://github.com/mineiro/gaffer/releases/download/v0.1.1/gaffer-linux-x86_64.tar.gz"
+      sha256 "19388f8a1b672822ffbc2a40330037b9bba0c701effe42255f9f1f40327f8b3e"
     end
   end
 

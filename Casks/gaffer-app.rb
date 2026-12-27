@@ -1,6 +1,6 @@
 cask "gaffer-app" do
-  version "0.1.0"
-  sha256 "02eb4cb7fc38e181f5116f1c185dad8f34f856d7a02c8543b370666ab9d386ac"
+  version "0.1.1"
+  sha256 "fa268d0ae35b86c38f6f739cb2fe3d4b7aa9b753b6e9e9da5535075e5c461dac"
 
   url "https://github.com/mineiro/gaffer/releases/download/v#{version}/Gaffer-#{version}.zip"
   name "Gaffer"
