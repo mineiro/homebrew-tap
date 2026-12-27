@@ -1,6 +1,6 @@
 cask "leech-app" do
-  version "0.1.12"
-  sha256 "985964d10f3b43ecaac83eabddcb1eb4eb6ce4a39a2d2e372da7c3aa32c44168"
+  version "0.1.13"
+  sha256 "3acc55b7a1b09de84ef281ac458d5ea1e171fcd4674f0b532471e55c6941c904"
 
   url "https://github.com/mineiro/leech/releases/download/v#{version}/Leech-#{version}.zip"
   name "Leech"
@@ -13,5 +13,8 @@ cask "leech-app" do
 
   uninstall quit: "io.github.mineiro.leech"
 
-  zap trash: "~/Library/Saved Application State/io.github.mineiro.leech.savedState"
+  zap trash: [
+    "~/Library/Application Support/Leech",
+    "~/Library/Saved Application State/io.github.mineiro.leech.savedState",
+  ]
 end
