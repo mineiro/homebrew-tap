@@ -7,23 +7,23 @@ class Leech < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mineiro/leech/releases/download/v0.1.13/leech-macos-arm64.tar.gz"
-      sha256 "cf21d6c229e85c6a1fa2cdf28db4686c1200e8c2b6484caa2f481238d48fb9ce"
+      url "https://github.com/mineiro/leech/releases/download/v0.1.14/leech-macos-arm64.tar.gz"
+      sha256 "e741d665b7e26b66ddb1630b6f37cdb49d8b418d6dd070e23ea364fa96dbcdff"
     end
     on_intel do
-      url "https://github.com/mineiro/leech/releases/download/v0.1.13/leech-macos-x86_64.tar.gz"
-      sha256 "5f47db745693df7962627e99c21ba1c3b93ca50244f046de728290c912e694fc"
+      url "https://github.com/mineiro/leech/releases/download/v0.1.14/leech-macos-x86_64.tar.gz"
+      sha256 "0f873023c3c336b48df78ad536dc35979e082da05071159e0a06b27904a659ba"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mineiro/leech/releases/download/v0.1.13/leech-linux-arm64.tar.gz"
-      sha256 "5b64ad1ca0f6a5ebe41d30651461830594ef17c4ac572dfc2ea8790d81f4b78f"
+      url "https://github.com/mineiro/leech/releases/download/v0.1.14/leech-linux-arm64.tar.gz"
+      sha256 "aa95a45f23cce91c7fa1b705e45aaad1f53dab70625c399391a9e61db6bc9e5e"
     end
     on_intel do
-      url "https://github.com/mineiro/leech/releases/download/v0.1.13/leech-linux-x86_64.tar.gz"
-      sha256 "cc9b47653e1117db242d3cebaf14ceeaaa41af9d0572f002f6de0adfca22ec4c"
+      url "https://github.com/mineiro/leech/releases/download/v0.1.14/leech-linux-x86_64.tar.gz"
+      sha256 "9e598a4497c28e74df037b43027810be6170cd20ad662ebbf96a541417a438f4"
     end
   end
 

@@ -1,6 +1,6 @@
 cask "leech-app" do
-  version "0.1.13"
-  sha256 "3acc55b7a1b09de84ef281ac458d5ea1e171fcd4674f0b532471e55c6941c904"
+  version "0.1.14"
+  sha256 "68de08c305e51e62e144bd6dbe0ee8cf0ce45c6c0f4149671ba56ce8fce97169"
 
   url "https://github.com/mineiro/leech/releases/download/v#{version}/Leech-#{version}.zip"
   name "Leech"
