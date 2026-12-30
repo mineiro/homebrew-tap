@@ -1,6 +1,6 @@
 cask "morcego" do
-  version "0.2.1"
-  sha256 "eb7c7fab88f9ff58d685fdbcc3eefc22a0549a7b154716ff49f50c80660f4a8c"
+  version "0.3.0"
+  sha256 "3775a05e20f27ce26e18c422e6b844732e8a082ee4882c533fce838b751e6831"
 
   url "https://github.com/mineiro/morcego/releases/download/v#{version}/Morcego-#{version}.zip"
   name "Morcego"
