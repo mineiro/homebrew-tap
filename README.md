@@ -17,8 +17,11 @@ brew install --cask mineiro/tap/gaffer-app
 Preview (alpha, beta, RC and final releases):
 
 ```sh
+brew trust --formula mineiro/tap/gaffer-preview  # Homebrew 7: once before using the alias
 brew install mineiro/tap/gaffer@preview
 brew install --cask mineiro/tap/gaffer-app@preview
 ```
 
-The formula works on macOS and Linux. The cask installs the signed, notarized macOS app. Homebrew lists `gaffer@preview` as `gaffer-preview`, including in `brew services`. Use the same channel for both packages. [Switching channels](https://github.com/mineiro/gaffer#switching-channels) keeps your configuration.
+For a one-command CLI install on macOS or Linux, use `brew install mineiro/tap/gaffer-preview` directly. `gaffer@preview` is an alias for that formula. Homebrew lists the service as `gaffer-preview`.
+
+The cask installs the signed, notarized macOS app and works on its own. Use the same channel for both packages. [Switching channels](https://github.com/mineiro/gaffer#switching-channels) keeps your configuration.
