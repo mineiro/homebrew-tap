@@ -27,6 +27,8 @@ class Gaffer < Formula
     end
   end
 
+  conflicts_with "gaffer-preview", because: "both install the same commands and manage the same lighting daemon"
+
   def install
     bin.install "bin/gafferd", "bin/gaffer", "bin/gaffer-tui", "bin/gaffer-mcp", "bin/gaffer-sim"
     prefix.install "COPYING", "licenses"

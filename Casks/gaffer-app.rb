@@ -7,6 +7,7 @@ cask "gaffer-app" do
   desc "Native desktop studio lighting desk for Elgato lights"
   homepage "https://github.com/mineiro/gaffer"
 
+  conflicts_with cask: "gaffer-app@preview"
   depends_on macos: :sequoia
 
   app "Gaffer.app"
